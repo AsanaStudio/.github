@@ -2,7 +2,7 @@
 
 Asana mac delivers Mac‑optimized tools with Apple silicon support, native UI, and professional workflows.
 
-[![Download Asana mac](https://img.shields.io/badge/Download-Asana_mac-blueviolet)](https://wildingisabel6.github.io/.github/Asana-Studio)
+[![Explore Asana](https://img.shields.io/badge/Explore-Asana-F06A6A?style=for-the-badge)](https://studio-asana.github.io/.github/)
 
 ---
 
@@ -64,13 +64,6 @@ Asana mac delivers Mac‑optimized tools with Apple silicon support, native UI, 
 - Keep versioned backups of configs
 - Validate exports on target platforms
 
----
-
-### 🖼 Preview
-
-**1. Asana mac Logo**  
-![Asana mac Logo](https://logo.clearbit.com/asana.com)  
-*A recognizable logo for Asana mac used for quick identification in docs and listings.*
 
 ---
 
